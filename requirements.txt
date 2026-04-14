@@ -1,0 +1,9 @@
+sanic==23.12.1
+SQLAlchemy==2.0.25
+asyncpg==0.29.0
+alembic==1.13.1
+PyJWT==2.8.0
+passlib[bcrypt]==1.7.4
+pydantic==2.5.3
+python-dotenv==1.0.1
+sanic-ext==23.12.0
